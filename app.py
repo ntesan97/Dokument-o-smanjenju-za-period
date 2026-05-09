@@ -281,7 +281,7 @@ def build_credit_note_xml(xlsx_path: str, period_start: str, period_end: str) ->
 # STREAMLIT UI
 # =============================================================================
 st.set_page_config(
-    page_title="Knjižno Odobrenje → UBL XML",
+    page_title="Konverter dokumenta o smanjenju za period → UBL XML",
     page_icon="📋",
     layout="centered",
 )
