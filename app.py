@@ -374,7 +374,7 @@ html, body, [class*="css"] { font-family: 'IBM Plex Sans', sans-serif; }
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown('<div class="app-title">Knjižno Odobrenje</div>', unsafe_allow_html=True)
+st.markdown('<div class="app-title">Konverter dokumenta o smanjenju za period</div>', unsafe_allow_html=True)
 st.markdown('<div class="app-subtitle">xlsx → ubl creditnote xml · serbian e-faktura</div>', unsafe_allow_html=True)
 
 # ── File upload ───────────────────────────────────────────────────────────────
